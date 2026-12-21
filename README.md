@@ -1,3 +1,6 @@
+# Important
+## This project will be no longer developed. I switched to https://github.com/nordcorp/offload
+
 # LiteTask
 
 LiteTask is a lightweight self-hosted task board with projects, comments, and user roles.
